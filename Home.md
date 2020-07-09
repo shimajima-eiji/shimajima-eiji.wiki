@@ -1,8 +1,21 @@
-各ページにラベル付けとして【分類名】を設定する。
-分類名は以下の通り。
+# GithubのREADME
+自分で使っていてもリポジトリが溢れすぎて管理がしきれなくなったのと、2017年よりGithub転職・スカウトを精力的に行っているので、そのための案内と手引。
+<br>**情報が多いと逆に見ない**という悲しい状況に苛まれたので、
+- 非IT事業者向け（官公庁など）
+- IT事業の人事・スカウト向け
+- 現場エンジニア・ハッカソンメンバー向け
 
-# 手引
-実際にGithub転職を運用したい人への参考情報。
+に自己紹介するのがこのリポジトリの目的。
 
-# 解説
-採用ご担当の方向けのご案内。
+- [Github](https://github.com/shimajima-eiji/README)
+- [Github Pages](https://shimajima-eiji.github.io/README)
+
+# Issueについて
+主に外向けの相談コーナーとして使っている。
+
+[相談事項の一覧（Issues）](https://github.com/shimajima-eiji/README/issues)
+
+# Wikiについて
+このリポジトリの使い方や、Github転職について解説する。
+
+[Wiki](https://github.com/shimajima-eiji/README/wiki)
