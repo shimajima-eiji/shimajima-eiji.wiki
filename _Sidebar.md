@@ -1,9 +1,3 @@
-# ページの見方
-各ページにラベル付けとして【分類名】を設定する。
-<br>分類名は以下の通り。
-
-## 手引
-実際にGithub転職を運用したい人への参考情報。
-
-## 解説
-採用ご担当の方向けのご案内。
+# おすすめページ
+- [契約の流れについて](https://github.com/shimajima-eiji/README/wiki/【解説】準委任契約：合意後の流れについて)
+- [実績一覧](https://github.com/shimajima-eiji/README/wiki/【解説】主要リポジトリ)
