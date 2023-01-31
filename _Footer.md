@@ -1,1 +1,1 @@
-[Wikiトップへ戻る](https://github.com/shimajima-eiji/README/wiki)
+[Wikiトップへ戻る](https://github.com/shimajima-eiji/shimajima-eiji/wiki)
